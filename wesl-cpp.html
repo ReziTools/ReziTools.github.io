@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>wesl-cpp - ReziTools</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 2rem;
+      font-family: Roboto, system-ui, sans-serif;
+      background: #14171c;
+      color: #e6e9ee;
+      line-height: 1.5;
+      font-size: 1.0625rem;
+    }
+    main {
+      max-width: 46rem;
+      margin: 0 auto;
+    }
+    .hero {
+      padding: 1.5rem 0 2rem;
+      border-bottom: 1px solid #2c333d;
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      font-size: 2.6rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+    }
+    .hero p {
+      margin: 0;
+      color: #9aa4b0;
+    }
+    a {
+      color: #7ab8ff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    h2 {
+      font-weight: 700;
+      margin-top: 2rem;
+      border-bottom: 1px solid #2c333d;
+      padding-bottom: 0.25rem;
+    }
+    .blurb {
+      color: #9aa4b0;
+      font-size: 1.05rem;
+      margin: 0.5rem 0 1.5rem;
+      max-width: 40rem;
+    }
+    .better {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .better li {
+      padding: 0.6rem 0.8rem;
+      background: #1c2129;
+      border: 1px solid #2c333d;
+      border-radius: 8px;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid #2c333d;
+      color: #9aa4b0;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #7ab8ff;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <header class="hero">
+      <h1>wesl-cpp</h1>
+      <p><a href="index.html">&larr; All projects</a></p>
+    </header>
+
+    <p class="blurb">Our C++23 library and toolchain for shader code. It implements WESL, an extension of WGSL -
+      the shading language used by WebGPU - and compiles shader modules down to a single WGSL shader. ReziApplication
+      uses it for its shaders.</p>
+
+    <h2>What it does</h2>
+    <ul class="better">
+      <li>Shader modules with imports between files.</li>
+      <li>Conditional shader code and overridable constants.</li>
+      <li>A C++23 library plus a command-line compiler.</li>
+    </ul>
+
+    <h2>License and source</h2>
+    <p class="blurb">Dual licensed under Apache-2.0 or MIT. The source code is on GitHub:
+      <a href="https://github.com/ReziTools/wesl-cpp">ReziTools/wesl-cpp</a>.</p>
+
+    <footer>
+      <p>&copy; 2026 ReziTools. All rights reserved. Redistribution is not allowed.</p>
+      <p><a href="license.html">Licenses &amp; third-party libraries</a></p>
+    </footer>
+  </main>
+</body>
+
+</html>
