@@ -9,7 +9,13 @@ Web builds of our educational structural mechanics software, running directly in
   remain available.
 - **ReziApplication** - our toolkit for building GPU-powered apps for desktop and web: windows, 3D
   graphics, UI controls and text. Currently a preview; sources coming Q1 2027 (MIT License).
+- **wesl-cpp** - a C++23 library and toolchain for WESL shaders, an extension of WGSL, the shading
+  language of WebGPU. Dual licensed Apache-2.0 or MIT.
 - **ReziEngine** - our original solver for Resistance of Materials problems, kept online for archival.
+
+## Planned
+
+- **ReziConstr** - a C++23 library for 3D geometric constraints.
 
 ## Links
 
