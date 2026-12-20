@@ -11,17 +11,20 @@
   .instr { color: #aaa; max-width: 60rem; }
   .instr code { background: #222; padding: 0.1em 0.4em; border-radius: 3px; }
   .group h2 { font-size: 1.1rem; color: #9ecbff; margin: 1.2rem 0 0.4rem; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-          gap: 1rem; }
-  .card { background: #1c1c1c; border: 1px solid #333; border-radius: 8px; padding: 0.8rem; }
-  .card h2 { font-size: 1rem; margin: 0 0 0.5rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+          gap: 0.75rem; align-items: stretch; }
+  .card { background: #1c1c1c; border: 1px solid #333; border-radius: 8px; padding: 0.65rem;
+          display: flex; flex-direction: column; min-width: 0; }
+  .card h2 { font-size: 0.95rem; margin: 0 0 0.4rem; }
   .btn { display: inline-block; background: #2d6cdf; color: #fff; text-decoration: none;
          padding: 0.3em 0.8em; border-radius: 4px; }
   .badge { display: inline-block; background: #444; color: #ddd; padding: 0.3em 0.8em;
            border-radius: 4px; }
   .card.desktop-only { border-style: dashed; }
-  .card img, .card iframe { width: 100%; height: 240px; border: 0; border-radius: 4px;
-                 background: #000; margin: 0.6rem 0; object-fit: cover; }
+  .card .thumb { width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; border-radius: 4px;
+                 background: #000; margin: 0.5rem 0; object-fit: cover; }
+  .card .placeholder { display: grid; place-items: center; color: #888; font-size: 0.85rem; }
+  .card details { margin-top: auto; }
   details summary { cursor: pointer; color: #9ecbff; }
   pre { max-height: 20rem; overflow: auto; background: #0d0d0d; padding: 0.6rem;
         border-radius: 4px; font-size: 12px; }
@@ -36,7 +39,7 @@
 <article class="card" id="01_basic_window">
   <h2>01_basic_window</h2>
   <p><a class="btn" href="01_basic_window.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="01_basic_window.html" loading="lazy" title="01_basic_window"></iframe>
+  <img class="thumb" src="frames/01_basic_window.png" loading="lazy" decoding="async" alt="01_basic_window thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -75,7 +78,7 @@ int main() {
 <article class="card" id="02_basic_shapes">
   <h2>02_basic_shapes</h2>
   <p><a class="btn" href="02_basic_shapes.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="02_basic_shapes.html" loading="lazy" title="02_basic_shapes"></iframe>
+  <img class="thumb" src="frames/02_basic_shapes.png" loading="lazy" decoding="async" alt="02_basic_shapes thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -155,7 +158,7 @@ int main() {
 <article class="card" id="08_timing_fps">
   <h2>08_timing_fps</h2>
   <p><a class="btn" href="08_timing_fps.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="08_timing_fps.html" loading="lazy" title="08_timing_fps"></iframe>
+  <img class="thumb" src="frames/08_timing_fps.png" loading="lazy" decoding="async" alt="08_timing_fps thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -289,7 +292,7 @@ int main() {
 <article class="card" id="03_input_keys">
   <h2>03_input_keys</h2>
   <p><a class="btn" href="03_input_keys.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="03_input_keys.html" loading="lazy" title="03_input_keys"></iframe>
+  <img class="thumb" src="frames/03_input_keys.png" loading="lazy" decoding="async" alt="03_input_keys thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -333,7 +336,7 @@ int main() {
 <article class="card" id="07_mouse_input">
   <h2>07_mouse_input</h2>
   <p><a class="btn" href="07_mouse_input.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="07_mouse_input.html" loading="lazy" title="07_mouse_input"></iframe>
+  <img class="thumb" src="frames/07_mouse_input.png" loading="lazy" decoding="async" alt="07_mouse_input thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -448,7 +451,7 @@ int main() {
 <article class="card" id="09_window_flags">
   <h2>09_window_flags</h2>
   <p><a class="btn" href="09_window_flags.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="09_window_flags.html" loading="lazy" title="09_window_flags"></iframe>
+  <img class="thumb" src="frames/09_window_flags.png" loading="lazy" decoding="async" alt="09_window_flags thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -629,7 +632,7 @@ int main() {
 <article class="card" id="10_text_input">
   <h2>10_text_input</h2>
   <p><a class="btn" href="10_text_input.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="10_text_input.html" loading="lazy" title="10_text_input"></iframe>
+  <img class="thumb" src="frames/10_text_input.png" loading="lazy" decoding="async" alt="10_text_input thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -750,7 +753,7 @@ int main() {
 <article class="card" id="11_sdf_text_scale">
   <h2>11_sdf_text_scale</h2>
   <p><a class="btn" href="11_sdf_text_scale.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="11_sdf_text_scale.html" loading="lazy" title="11_sdf_text_scale"></iframe>
+  <img class="thumb" src="frames/11_sdf_text_scale.png" loading="lazy" decoding="async" alt="11_sdf_text_scale thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -853,7 +856,7 @@ int main() {
 <article class="card" id="12_greek_cyrillic">
   <h2>12_greek_cyrillic</h2>
   <p><a class="btn" href="12_greek_cyrillic.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="12_greek_cyrillic.html" loading="lazy" title="12_greek_cyrillic"></iframe>
+  <img class="thumb" src="frames/12_greek_cyrillic.png" loading="lazy" decoding="async" alt="12_greek_cyrillic thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -929,7 +932,7 @@ int main() {
 <article class="card" id="13_wrapped_text">
   <h2>13_wrapped_text</h2>
   <p><a class="btn" href="13_wrapped_text.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="13_wrapped_text.html" loading="lazy" title="13_wrapped_text"></iframe>
+  <img class="thumb" src="frames/13_wrapped_text.png" loading="lazy" decoding="async" alt="13_wrapped_text thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -1040,7 +1043,7 @@ int main() {
 <article class="card" id="39_text_scripts">
   <h2>39_text_scripts</h2>
   <p><a class="btn" href="39_text_scripts.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="39_text_scripts.html" loading="lazy" title="39_text_scripts"></iframe>
+  <img class="thumb" src="frames/39_text_scripts.png" loading="lazy" decoding="async" alt="39_text_scripts thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -1172,7 +1175,7 @@ int main() {
 <article class="card" id="05_controls_gallery">
   <h2>05_controls_gallery</h2>
   <p><a class="btn" href="05_controls_gallery.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="05_controls_gallery.html" loading="lazy" title="05_controls_gallery"></iframe>
+  <img class="thumb" src="frames/05_controls_gallery.png" loading="lazy" decoding="async" alt="05_controls_gallery thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -1399,7 +1402,7 @@ int main() {
 <article class="card" id="06_floating_panels">
   <h2>06_floating_panels</h2>
   <p><a class="btn" href="06_floating_panels.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="06_floating_panels.html" loading="lazy" title="06_floating_panels"></iframe>
+  <img class="thumb" src="frames/06_floating_panels.png" loading="lazy" decoding="async" alt="06_floating_panels thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -1471,7 +1474,7 @@ int main() {
 <article class="card" id="15_npatch_panel">
   <h2>15_npatch_panel</h2>
   <p><a class="btn" href="15_npatch_panel.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="15_npatch_panel.html" loading="lazy" title="15_npatch_panel"></iframe>
+  <img class="thumb" src="frames/15_npatch_panel.png" loading="lazy" decoding="async" alt="15_npatch_panel thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -1608,7 +1611,7 @@ int main() {
 <article class="card" id="17_theming">
   <h2>17_theming</h2>
   <p><a class="btn" href="17_theming.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="17_theming.html" loading="lazy" title="17_theming"></iframe>
+  <img class="thumb" src="frames/17_theming.png" loading="lazy" decoding="async" alt="17_theming thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -1743,7 +1746,7 @@ int main() {
 <article class="card" id="18_toast_banner">
   <h2>18_toast_banner</h2>
   <p><a class="btn" href="18_toast_banner.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="18_toast_banner.html" loading="lazy" title="18_toast_banner"></iframe>
+  <img class="thumb" src="frames/18_toast_banner.png" loading="lazy" decoding="async" alt="18_toast_banner thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -1856,7 +1859,7 @@ int main() {
 <article class="card" id="19_layout_modes">
   <h2>19_layout_modes</h2>
   <p><a class="btn" href="19_layout_modes.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="19_layout_modes.html" loading="lazy" title="19_layout_modes"></iframe>
+  <img class="thumb" src="frames/19_layout_modes.png" loading="lazy" decoding="async" alt="19_layout_modes thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -1951,7 +1954,7 @@ int main() {
 <article class="card" id="20_scroll_tables">
   <h2>20_scroll_tables</h2>
   <p><a class="btn" href="20_scroll_tables.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="20_scroll_tables.html" loading="lazy" title="20_scroll_tables"></iframe>
+  <img class="thumb" src="frames/20_scroll_tables.png" loading="lazy" decoding="async" alt="20_scroll_tables thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -2036,7 +2039,7 @@ int main() {
 <article class="card" id="27_ui_showcase">
   <h2>27_ui_showcase</h2>
   <p><a class="btn" href="27_ui_showcase.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="27_ui_showcase.html" loading="lazy" title="27_ui_showcase"></iframe>
+  <img class="thumb" src="frames/27_ui_showcase.png" loading="lazy" decoding="async" alt="27_ui_showcase thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -3385,7 +3388,7 @@ int main() {
 <article class="card" id="29_containers">
   <h2>29_containers</h2>
   <p><a class="btn" href="29_containers.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="29_containers.html" loading="lazy" title="29_containers"></iframe>
+  <img class="thumb" src="frames/29_containers.png" loading="lazy" decoding="async" alt="29_containers thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -3506,7 +3509,7 @@ int main() {
 <article class="card" id="30_widgets_extra">
   <h2>30_widgets_extra</h2>
   <p><a class="btn" href="30_widgets_extra.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="30_widgets_extra.html" loading="lazy" title="30_widgets_extra"></iframe>
+  <img class="thumb" src="frames/30_widgets_extra.png" loading="lazy" decoding="async" alt="30_widgets_extra thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -3596,7 +3599,7 @@ int main() {
 <article class="card" id="31_containers_grid">
   <h2>31_containers_grid</h2>
   <p><a class="btn" href="31_containers_grid.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="31_containers_grid.html" loading="lazy" title="31_containers_grid"></iframe>
+  <img class="thumb" src="frames/31_containers_grid.png" loading="lazy" decoding="async" alt="31_containers_grid thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -3683,7 +3686,7 @@ int main() {
 <article class="card" id="32_containers_scopes">
   <h2>32_containers_scopes</h2>
   <p><a class="btn" href="32_containers_scopes.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="32_containers_scopes.html" loading="lazy" title="32_containers_scopes"></iframe>
+  <img class="thumb" src="frames/32_containers_scopes.png" loading="lazy" decoding="async" alt="32_containers_scopes thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -3802,7 +3805,7 @@ int main() {
 <article class="card" id="35_layout_gallery">
   <h2>35_layout_gallery</h2>
   <p><a class="btn" href="35_layout_gallery.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="35_layout_gallery.html" loading="lazy" title="35_layout_gallery"></iframe>
+  <img class="thumb" src="frames/35_layout_gallery.png" loading="lazy" decoding="async" alt="35_layout_gallery thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -4728,7 +4731,7 @@ int main() {
 <article class="card" id="04_3d_camera">
   <h2>04_3d_camera</h2>
   <p><a class="btn" href="04_3d_camera.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="04_3d_camera.html" loading="lazy" title="04_3d_camera"></iframe>
+  <img class="thumb" src="frames/04_3d_camera.png" loading="lazy" decoding="async" alt="04_3d_camera thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -4802,7 +4805,7 @@ int main() {
 <article class="card" id="14_image_load">
   <h2>14_image_load</h2>
   <p><a class="btn" href="14_image_load.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="14_image_load.html" loading="lazy" title="14_image_load"></iframe>
+  <img class="thumb" src="frames/14_image_load.png" loading="lazy" decoding="async" alt="14_image_load thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -4919,7 +4922,7 @@ int main() {
 <article class="card" id="16_target_capture">
   <h2>16_target_capture</h2>
   <p><a class="btn" href="16_target_capture.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="16_target_capture.html" loading="lazy" title="16_target_capture"></iframe>
+  <img class="thumb" src="frames/16_target_capture.png" loading="lazy" decoding="async" alt="16_target_capture thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -5037,7 +5040,7 @@ int main() {
 <article class="card" id="21_ray_picking">
   <h2>21_ray_picking</h2>
   <p><a class="btn" href="21_ray_picking.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="21_ray_picking.html" loading="lazy" title="21_ray_picking"></iframe>
+  <img class="thumb" src="frames/21_ray_picking.png" loading="lazy" decoding="async" alt="21_ray_picking thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -5166,7 +5169,7 @@ int main() {
 <article class="card" id="22_compute_pass">
   <h2>22_compute_pass</h2>
   <p><a class="btn" href="22_compute_pass.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="22_compute_pass.html" loading="lazy" title="22_compute_pass"></iframe>
+  <img class="thumb" src="frames/22_compute_pass.png" loading="lazy" decoding="async" alt="22_compute_pass thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -5309,7 +5312,7 @@ int main() {
 <article class="card" id="23_multi_viewport">
   <h2>23_multi_viewport</h2>
   <p><a class="btn" href="23_multi_viewport.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="23_multi_viewport.html" loading="lazy" title="23_multi_viewport"></iframe>
+  <img class="thumb" src="frames/23_multi_viewport.png" loading="lazy" decoding="async" alt="23_multi_viewport thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -5438,7 +5441,7 @@ int main() {
 <article class="card" id="24_wireframe_grid">
   <h2>24_wireframe_grid</h2>
   <p><a class="btn" href="24_wireframe_grid.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="24_wireframe_grid.html" loading="lazy" title="24_wireframe_grid"></iframe>
+  <img class="thumb" src="frames/24_wireframe_grid.png" loading="lazy" decoding="async" alt="24_wireframe_grid thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -5519,7 +5522,7 @@ int main() {
 <article class="card" id="25_custom_renderer">
   <h2>25_custom_renderer</h2>
   <p><a class="btn" href="25_custom_renderer.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="25_custom_renderer.html" loading="lazy" title="25_custom_renderer"></iframe>
+  <img class="thumb" src="frames/25_custom_renderer.png" loading="lazy" decoding="async" alt="25_custom_renderer thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -5662,7 +5665,7 @@ int main() {
 <article class="card" id="26_perf_instancing">
   <h2>26_perf_instancing</h2>
   <p><a class="btn" href="26_perf_instancing.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="26_perf_instancing.html" loading="lazy" title="26_perf_instancing"></iframe>
+  <img class="thumb" src="frames/26_perf_instancing.png" loading="lazy" decoding="async" alt="26_perf_instancing thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -5787,7 +5790,7 @@ int main() {
 <article class="card" id="28_render_showcase">
   <h2>28_render_showcase</h2>
   <p><a class="btn" href="28_render_showcase.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="28_render_showcase.html" loading="lazy" title="28_render_showcase"></iframe>
+  <img class="thumb" src="frames/28_render_showcase.png" loading="lazy" decoding="async" alt="28_render_showcase thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -6162,7 +6165,7 @@ int main() {
 <article class="card" id="33_ortho_projection">
   <h2>33_ortho_projection</h2>
   <p><a class="btn" href="33_ortho_projection.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="33_ortho_projection.html" loading="lazy" title="33_ortho_projection"></iframe>
+  <img class="thumb" src="frames/33_ortho_projection.png" loading="lazy" decoding="async" alt="33_ortho_projection thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -6298,7 +6301,7 @@ int main() {
 <article class="card" id="34_file_dialog">
   <h2>34_file_dialog</h2>
   <p><a class="btn" href="34_file_dialog.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="34_file_dialog.html" loading="lazy" title="34_file_dialog"></iframe>
+  <img class="thumb" src="frames/34_file_dialog.png" loading="lazy" decoding="async" alt="34_file_dialog thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -6510,7 +6513,7 @@ int main() {
 <article class="card" id="36_desktop_app">
   <h2>36_desktop_app</h2>
   <p><a class="btn" href="36_desktop_app.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="36_desktop_app.html" loading="lazy" title="36_desktop_app"></iframe>
+  <img class="thumb" src="frames/36_desktop_app.png" loading="lazy" decoding="async" alt="36_desktop_app thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -6963,7 +6966,7 @@ int main() {
 <article class="card" id="37_audio_playback">
   <h2>37_audio_playback</h2>
   <p><a class="btn" href="37_audio_playback.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="37_audio_playback.html" loading="lazy" title="37_audio_playback"></iframe>
+  <img class="thumb" src="frames/37_audio_playback.png" loading="lazy" decoding="async" alt="37_audio_playback thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -7045,7 +7048,7 @@ int main() {
 <article class="card" id="38_music_player">
   <h2>38_music_player</h2>
   <p><a class="btn" href="38_music_player.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="38_music_player.html" loading="lazy" title="38_music_player"></iframe>
+  <img class="thumb" src="frames/38_music_player.png" loading="lazy" decoding="async" alt="38_music_player thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -7406,6 +7409,7 @@ int main() {
 <article class="card desktop-only" id="40_multiwindow">
   <h2>40_multiwindow</h2>
   <p><span class="badge">desktop only</span></p>
+  <img class="thumb" src="frames/40_multiwindow.png" loading="lazy" decoding="async" alt="40_multiwindow thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -7619,7 +7623,7 @@ int main() {
 <article class="card" id="41_logo">
   <h2>41_logo</h2>
   <p><a class="btn" href="41_logo.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="41_logo.html" loading="lazy" title="41_logo"></iframe>
+  <img class="thumb" src="frames/41_logo.png" loading="lazy" decoding="async" alt="41_logo thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -7727,7 +7731,7 @@ int main() {
 <article class="card" id="42_trackpad_gestures">
   <h2>42_trackpad_gestures</h2>
   <p><a class="btn" href="42_trackpad_gestures.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="42_trackpad_gestures.html" loading="lazy" title="42_trackpad_gestures"></iframe>
+  <img class="thumb" src="frames/42_trackpad_gestures.png" loading="lazy" decoding="async" alt="42_trackpad_gestures thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -7797,7 +7801,7 @@ int main() {
 <article class="card" id="43_animations">
   <h2>43_animations</h2>
   <p><a class="btn" href="43_animations.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="43_animations.html" loading="lazy" title="43_animations"></iframe>
+  <img class="thumb" src="frames/43_animations.png" loading="lazy" decoding="async" alt="43_animations thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
@@ -7864,7 +7868,7 @@ int main() {
 <article class="card" id="44_animation_showcase">
   <h2>44_animation_showcase</h2>
   <p><a class="btn" href="44_animation_showcase.html" target="_blank" rel="noopener">Open demo</a></p>
-  <iframe src="44_animation_showcase.html" loading="lazy" title="44_animation_showcase"></iframe>
+  <img class="thumb" src="frames/44_animation_showcase.png" loading="lazy" decoding="async" alt="44_animation_showcase thumbnail">
   <details>
     <summary>source</summary>
     <pre><code>// Copyright (c) 2026 ReziTools. Licensed under the MIT License.
